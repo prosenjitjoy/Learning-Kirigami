@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=forms
+Comment=forms Kirigami Application
+Version=1.0
+Exec=forms
+Icon=applications-development
+Type=Application
+Terminal=false
+Categories=Utility

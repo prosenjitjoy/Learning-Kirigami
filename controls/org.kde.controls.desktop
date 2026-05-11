@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=controls
+Comment=controls Kirigami Application
+Version=1.0
+Exec=controls
+Icon=applications-development
+Type=Application
+Terminal=false
+Categories=Utility

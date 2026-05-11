@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=toolbars
+Comment=toolbars Kirigami Application
+Version=1.0
+Exec=toolbars
+Icon=applications-development
+Type=Application
+Terminal=false
+Categories=Utility

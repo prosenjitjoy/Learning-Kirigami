@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=actions
+Comment=actions Kirigami Application
+Version=1.0
+Exec=actions
+Icon=applications-development
+Type=Application
+Terminal=false
+Categories=Utility

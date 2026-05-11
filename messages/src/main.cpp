@@ -1,0 +1,33 @@
+#include <KIconTheme>
+#include <KLocalizedQmlContext>
+#include <KLocalizedString>
+#include <QGuiApplication>
+#include <QQmlApplicationEngine>
+#include <QQmlContext>
+#include <QQuickStyle>
+
+int main(int argc, char* argv[]) {
+    KIconTheme::initTheme();
+    KLocalizedString::setApplicationDomain("tutorial");
+    QGuiApplication::setOrganizationName(QStringLiteral("KDE"));
+    QGuiApplication::setOrganizationDomain(QStringLiteral("kde.org"));
+    QGuiApplication::setApplicationName(QStringLiteral("Kirigami Tutorial"));
+
+    QGuiApplication app(argc, argv);
+    QQuickStyle::setStyle(QStringLiteral("org.kde.breeze"));
+
+    if (qEnvironmentVariableIsEmpty("QT_QUICK_CONTROLS_STYLE")) {
+        QQuickStyle::setStyle(QStringLiteral("org.kde.desktop"));
+    }
+
+    QQmlApplicationEngine engine;
+
+    engine.rootContext()->setContextObject(new KLocalizedQmlContext(&engine));
+    engine.loadFromModule("org.kde.tutorial", "Main");
+
+    if (engine.rootObjects().isEmpty()) {
+        return -1;
+    }
+
+    return app.exec();
+}

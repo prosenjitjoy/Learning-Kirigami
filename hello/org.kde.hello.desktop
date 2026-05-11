@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=Kirigami Hello
+Comment=hello Kirigami Application
+Version=1.0
+Exec=kirigami-hello
+Icon=kde
+Type=Application
+Terminal=false
+Categories=Utility

@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=messages
+Comment=messages Kirigami Application
+Version=1.0
+Exec=messages
+Icon=applications-development
+Type=Application
+Terminal=false
+Categories=Utility

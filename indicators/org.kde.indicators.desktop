@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=indicators
+Comment=indicators Kirigami Application
+Version=1.0
+Exec=indicators
+Icon=applications-development
+Type=Application
+Terminal=false
+Categories=Utility

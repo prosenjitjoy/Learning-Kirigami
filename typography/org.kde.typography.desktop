@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=typography
+Comment=typography Kirigami Application
+Version=1.0
+Exec=typography
+Icon=applications-development
+Type=Application
+Terminal=false
+Categories=Utility

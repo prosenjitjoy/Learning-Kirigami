@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=listviews
+Comment=listviews Kirigami Application
+Version=1.0
+Exec=listviews
+Icon=applications-development
+Type=Application
+Terminal=false
+Categories=Utility

@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=cards
+Comment=cards Kirigami Application
+Version=1.0
+Exec=cards
+Icon=applications-development
+Type=Application
+Terminal=false
+Categories=Utility

@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=colors
+Comment=colors Kirigami Application
+Version=1.0
+Exec=colors
+Icon=applications-development
+Type=Application
+Terminal=false
+Categories=Utility

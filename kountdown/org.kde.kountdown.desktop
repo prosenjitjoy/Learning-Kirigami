@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=kountdown
+Comment=kountdown Kirigami Application
+Version=1.0
+Exec=kountdown
+Icon=applications-development
+Type=Application
+Terminal=false
+Categories=Utility

@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=pages
+Comment=pages Kirigami Application
+Version=1.0
+Exec=pages
+Icon=applications-development
+Type=Application
+Terminal=false
+Categories=Utility

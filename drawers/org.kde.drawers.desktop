@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=drawers
+Comment=drawers Kirigami Application
+Version=1.0
+Exec=drawers
+Icon=applications-development
+Type=Application
+Terminal=false
+Categories=Utility

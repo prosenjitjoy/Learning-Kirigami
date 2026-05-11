@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=chips
+Comment=chips Kirigami Application
+Version=1.0
+Exec=chips
+Icon=applications-development
+Type=Application
+Terminal=false
+Categories=Utility
